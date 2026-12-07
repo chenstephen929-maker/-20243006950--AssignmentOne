@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_main_banner"
+            android:foreground="#66000000"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/home_title"
+            android:textColor="@android:color/white"
+            android:textSize="40sp" />
+    </FrameLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:columnCount="4"
+        android:rowCount="1"
+        android:background="@color/campus_green"
+        android:useDefaultMargins="false">
+
+        <LinearLayout style="@style/CampusTile">
+            <ImageButton
+                android:id="@+id/button_facilities"
+                style="@style/CampusImageButton"
+                android:src="@drawable/img_btn_facilities"
+                android:contentDescription="@string/facilities" />
+
+            <TextView
+                style="@style/CampusTileLabel"
+                android:text="@string/facilities" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/CampusTile">
+            <ImageButton
+                android:id="@+id/button_events"
+                style="@style/CampusImageButton"
+                android:src="@drawable/img_btn_events"
+                android:contentDescription="@string/events" />
+
+            <TextView
+                style="@style/CampusTileLabel"
+                android:text="@string/events" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/CampusTile">
+            <ImageButton
+                android:id="@+id/button_clubs"
+                style="@style/CampusImageButton"
+                android:src="@drawable/img_btn_clubs"
+                android:contentDescription="@string/clubs" />
+
+            <TextView
+                style="@style/CampusTileLabel"
+                android:text="@string/clubs" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/CampusTile">
+            <ImageButton
+                android:id="@+id/button_support"
+                style="@style/CampusImageButton"
+                android:src="@drawable/img_btn_support"
+                android:contentDescription="@string/support" />
+
+            <TextView
+                style="@style/CampusTileLabel"
+                android:text="@string/support" />
+        </LinearLayout>
+
+    </GridLayout>
+</LinearLayout>
