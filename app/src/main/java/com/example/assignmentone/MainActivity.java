@@ -15,6 +15,12 @@ public class MainActivity extends AppCompatActivity {
 
     static final String EXTRA_TOPIC_INDEX = "com.example.assignmentone.extra.TOPIC_INDEX";
 
+    // These indexes follow the order of the entries in res/values/array.xml.
+    private static final int FACILITIES_INDEX = 0;
+    private static final int EVENTS_INDEX = 1;
+    private static final int CLUBS_INDEX = 2;
+    private static final int SUPPORT_INDEX = 3;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -29,26 +35,25 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void onFacilitiesClick(View view) {
-        Toast.makeText(this, "Facilities clicked", Toast.LENGTH_SHORT).show();
-        openDetail(0);
+        openDetail(FACILITIES_INDEX, R.string.facilities);
     }
 
     public void onEventsClick(View view) {
-        Toast.makeText(this, "Events clicked", Toast.LENGTH_SHORT).show();
-        openDetail(1);
+        openDetail(EVENTS_INDEX, R.string.events);
     }
 
     public void onClubsClick(View view) {
-        Toast.makeText(this, "Clubs clicked", Toast.LENGTH_SHORT).show();
-        openDetail(2);
+        openDetail(CLUBS_INDEX, R.string.clubs);
     }
 
     public void onSupportClick(View view) {
-        Toast.makeText(this, "Support clicked", Toast.LENGTH_SHORT).show();
-        openDetail(3);
+        openDetail(SUPPORT_INDEX, R.string.support);
     }
 
-    private void openDetail(int topicIndex) {
+    private void openDetail(int topicIndex, int topicLabelResId) {
+        String message = getString(R.string.topic_clicked, getString(topicLabelResId));
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
+
         Intent intent = new Intent(this, DetailActivity.class);
         intent.putExtra(EXTRA_TOPIC_INDEX, topicIndex);
         startActivity(intent);
