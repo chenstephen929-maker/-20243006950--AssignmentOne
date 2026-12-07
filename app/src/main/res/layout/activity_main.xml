@@ -15,6 +15,7 @@
             android:layout_height="match_parent"
             android:scaleType="centerCrop"
             android:src="@drawable/img_main_banner"
+            android:foreground="#66000000"
             android:importantForAccessibility="no" />
 
         <TextView
@@ -33,7 +34,8 @@
         android:orientation="horizontal"
         android:columnCount="2"
         android:rowCount="2"
-        android:useDefaultMargins="true">
+        android:background="@color/campus_green"
+        android:useDefaultMargins="false">
 
         <LinearLayout style="@style/CampusTile">
             <ImageButton
