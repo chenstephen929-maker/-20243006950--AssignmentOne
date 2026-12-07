@@ -42,7 +42,8 @@
                 android:id="@+id/button_facilities"
                 style="@style/CampusImageButton"
                 android:src="@drawable/img_btn_facilities"
-                android:contentDescription="@string/facilities" />
+                android:contentDescription="@string/facilities"
+                android:onClick="onFacilitiesClick" />
 
             <TextView
                 style="@style/CampusTileLabel"
@@ -54,7 +55,8 @@
                 android:id="@+id/button_events"
                 style="@style/CampusImageButton"
                 android:src="@drawable/img_btn_events"
-                android:contentDescription="@string/events" />
+                android:contentDescription="@string/events"
+                android:onClick="onEventsClick" />
 
             <TextView
                 style="@style/CampusTileLabel"
@@ -66,7 +68,8 @@
                 android:id="@+id/button_clubs"
                 style="@style/CampusImageButton"
                 android:src="@drawable/img_btn_clubs"
-                android:contentDescription="@string/clubs" />
+                android:contentDescription="@string/clubs"
+                android:onClick="onClubsClick" />
 
             <TextView
                 style="@style/CampusTileLabel"
@@ -78,7 +81,8 @@
                 android:id="@+id/button_support"
                 style="@style/CampusImageButton"
                 android:src="@drawable/img_btn_support"
-                android:contentDescription="@string/support" />
+                android:contentDescription="@string/support"
+                android:onClick="onSupportClick" />
 
             <TextView
                 style="@style/CampusTileLabel"
